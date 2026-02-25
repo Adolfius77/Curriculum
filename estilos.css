@@ -1,0 +1,67 @@
+.nombre_alumno{
+    font-size: 20px;
+    color: rgb(3, 26, 49);
+    font-family: sans-serif ;
+    font-style: bold;
+    background-color: cadetblue;
+    border: 1px solid black;
+    width: 500px;
+    height: 200px;
+}
+.contenido_cv{
+    font-size: 15px;
+    color: rgb(3, 26, 49);
+    font-family: sans-serif ;
+    background-color: bisque;
+    border: 1px solid black;
+    padding-top: 10px;
+    width: 500px;
+    height: 200px;
+}
+.imagenes{
+    border: 1px solid black;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    width: 500px;
+    height: 300px;
+}
+.imagenes > img{
+    margin-right: 25px;
+    
+}
+#imagen_sigma{
+   
+    float: left;
+    width: 150px;
+    height: 150px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+#habilidades_tecnicas {
+    font-family: sans-serif;
+    color: #880808;
+    margin-left: 20px;
+}
+#perfil_profesional{
+    font-family: sans-serif;
+    color: #880808;
+    margin-left: 20px;
+}
+.carta_presentacion{
+    font-family: sans-serif;
+    color: black;
+    margin-left: 20px;
+}
+#imagenes_redes img {
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.redes{
+    border: 1px solid black;
+    width: 500px;
+    height: 240px;
+}
